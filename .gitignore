@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+*.local
+.vite
+
+# QA artifacts
+shots/test/
+shots/*.log
+*.log
+*-report.json
+
+# OS
+.DS_Store
+Thumbs.db
